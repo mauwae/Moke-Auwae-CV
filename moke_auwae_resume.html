@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moke Auwae – Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1a2744;
+    --gold: #b8954a;
+    --gold-light: #d4af6e;
+    --cream: #faf7f2;
+    --gray: #6b7280;
+    --rule: #d9cfc0;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--cream);
+    color: var(--navy);
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 1.65;
+  }
+  .page {
+    max-width: 860px;
+    margin: 40px auto;
+    background: #fff;
+    box-shadow: 0 4px 40px rgba(26,39,68,0.12);
+    padding: 0;
+    border-top: 6px solid var(--gold);
+  }
+  header {
+    background: var(--navy);
+    color: #fff;
+    padding: 48px 56px 40px;
+    position: relative;
+  }
+  header::after {
+    content: '';
+    display: block;
+    width: 64px;
+    height: 3px;
+    background: var(--gold);
+    margin-top: 20px;
+  }
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+    color: #fff;
+  }
+  .subtitle {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-top: 6px;
+  }
+  .contact {
+    display: flex;
+    gap: 32px;
+    margin-top: 18px;
+    font-size: 13.5px;
+    color: rgba(255,255,255,0.75);
+    flex-wrap: wrap;
+  }
+  .contact a { color: inherit; text-decoration: none; }
+  .contact span::before { content: ''; }
+  main { padding: 40px 56px 56px; }
+  section { margin-bottom: 36px; }
+  .section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+    padding-bottom: 7px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .job { margin-bottom: 22px; }
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 2px;
+  }
+  .job-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .job-date {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--gray);
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+  .job-org {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  .job p {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.6;
+  }
+  .edu-item {
+    font-size: 14.5px;
+    color: #333;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .edu-item:last-child { border-bottom: none; }
+  .training-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5px 32px;
+  }
+  .training-item {
+    font-size: 13.5px;
+    color: #444;
+    padding: 4px 0;
+    padding-left: 14px;
+    position: relative;
+  }
+  .training-item::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 10px;
+    top: 6px;
+  }
+  .awards-assoc {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .award-item, .assoc-item {
+    font-size: 14px;
+    color: #444;
+    padding: 4px 0;
+    padding-left: 14px;
+    position: relative;
+  }
+  .award-item::before, .assoc-item::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 10px;
+    top: 6px;
+  }
+  footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 11px;
+    color: var(--gray);
+    border-top: 1px solid var(--rule);
+    letter-spacing: 1px;
+  }
+  @media print {
+    body { background: #fff; }
+    .page { box-shadow: none; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Moke Auwae</h1>
+    <div class="subtitle">Emergency Management &amp; Public Safety Leader</div>
+    <div class="contact">
+      <span>📞 916.871.3814</span>
+      <span>✉ moke.auwae@yahoo.com</span>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="section-label">Education</div>
+      <div class="edu-item">Bachelor of Science in Emergency Management</div>
+      <div class="edu-item">Federal Bureau of Investigations – Hazardous Devices School</div>
+      <div class="edu-item">Sherman Block Supervisory Leadership Institute</div>
+      <div class="edu-item">National Emergency Management Basic Academy</div>
+      <div class="edu-item">National Emergency Management Advanced Academy</div>
+    </section>
+
+    <section>
+      <div class="section-label">Training &amp; Qualifications</div>
+      <div class="training-grid">
+        <div class="training-item">CSTI – Terrorism &amp; Homeland Security Specialist</div>
+        <div class="training-item">Active Violence Response Instructor</div>
+        <div class="training-item">CSTI – Advanced Professional Certificate</div>
+        <div class="training-item">CSTI – Public Information Officer Specialist</div>
+        <div class="training-item">CSTI – Emergency Management Specialist</div>
+        <div class="training-item">Cal OES Type III: EOC Director, Coordinator &amp; Safety Officer</div>
+        <div class="training-item">CSTI – ICS Outreach Instructor Certificate</div>
+        <div class="training-item">L0449 ICS Outreach Instructor Certificate</div>
+        <div class="training-item">L0110 National Emergency Management Basic Academy TtT</div>
+        <div class="training-item">CA POST Supervisory Certificate</div>
+        <div class="training-item">CA POST Advanced Certificate</div>
+        <div class="training-item">Robert Prestley Institute – Criminal Investigation Certificate</div>
+        <div class="training-item">Rangemaster – Tactical Handgun, Shotgun &amp; Carbine Instructor</div>
+        <div class="training-item">ATF Advanced Explosive Destruction Techniques</div>
+        <div class="training-item">ATF Homemade Explosives</div>
+        <div class="training-item">FBI Intermediate Electronics</div>
+        <div class="training-item">FBI Bomb Squad Commander's Course</div>
+        <div class="training-item">Advanced Ordnance Recognition for Law Enforcement</div>
+        <div class="training-item">Incident Response to Terrorist Bombing Instructor</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-label">Experience</div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Type I Liaison Officer, Trainee</div>
+          <div class="job-date">May 2023 – Present</div>
+        </div>
+        <div class="job-org">Pioneer Fire Protection District / CA Interagency Incident Management Team 5</div>
+        <p>Responds to complex all-hazard incidents as a rostered member of a USFS-managed Complex Incident Management Team. Provides conduit for cooperating and assisting agencies to communicate with the Incident Management Team.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">ICS Outreach Instructor</div>
+          <div class="job-date">March 2023 – Present</div>
+        </div>
+        <div class="job-org">California Specialized Training Institute</div>
+        <p>Plans, manages and delivers ICS courses from beginner through advanced levels, including EOC Position Specific classes.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">ICS Outreach Instructor</div>
+          <div class="job-date">December 2022 – Present</div>
+        </div>
+        <div class="job-org">Nevada Division of Emergency Management</div>
+        <p>Delivers ICS courses from beginner through advanced topics.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Co-Director, Disaster Recovery</div>
+          <div class="job-date">September 2021 – May 2023</div>
+        </div>
+        <div class="job-org">El Dorado County Disaster Recovery Team</div>
+        <p>Managed and coordinated all recovery activities following four federally declared disasters, including debris removal from the Caldor Fire (2021) and Mosquito Fire (2022). Oversaw Right of Entry collection, public education, vendor contracting, and comprehensive federal/state/local reporting.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Supervisor, Office of Emergency Services</div>
+          <div class="job-date">April 2017 – December 2022</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Supervised staff in Placerville and South Lake Tahoe engaged in Search and Rescue and Emergency Management. Managed federal/state grant programs, EOC operations and training, and served as Law Enforcement Mutual Aid Coordinator, Active Violence Response Instructor, Threat Assessment Team member, and Terrorism Liaison Officer-Coordinator.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Search and Rescue Coordinator</div>
+          <div class="job-date">April 2017 – Present</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Acts as incident commander for SAR missions, setting objectives for each operational period. Manages personnel, training, recruiting, budgeting, and fundraising when not on mission.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Bomb Squad Team Member</div>
+          <div class="job-date">2010 – 2022</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Responded to suspicious packages, found explosives, and IED incidents. Operated Telemax and Remotec F6B robot platforms, handled explosives, conducted post-blast investigations, and delivered community training on terrorist bombing response and homemade explosive recognition.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">sUAS Team Sergeant &amp; Pilot</div>
+          <div class="job-date">2017 – 2020</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Founded and built the Sheriff's Office Small Unmanned Aerial System team. Oversaw airframe acquisition, policy development, pilot training, mission deployments, and budget. Part 107 and CA POST certified pilot/observer.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Bomb Squad Commander</div>
+          <div class="job-date">2012 – 2019</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Supervised bomb squad personnel, managed unit budget and equipment, coordinated training, and served as liaison with FBI, ATF, Sacramento Area Regional Bomb Squad, and county specialty units. Ensured compliance with FBI, ATF, and OSHA regulations.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Patrol Supervisor</div>
+          <div class="job-date">2016 – 2017</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Supervised 10–14 deputies on the west slope. Prepared evaluations, approved reports, and handled complaints.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Court Security Supervisor</div>
+          <div class="job-date">2014 – 2016</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Supervised security officers and bailiffs at El Dorado Superior Courts. Managed scheduling, training, security reviews, and served as liaison between court staff, judges, and the Sheriff's Office for 20 employees.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Detective Sergeant</div>
+          <div class="job-date">2012 – 2014</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Supervised 19 detectives and 2 support staff. Assigned cases, reviewed written work, managed budgets for CSI and Investigations divisions, and supervised Critical Incident Response Teams.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Patrol Sergeant</div>
+          <div class="job-date">2005 – 2009 &amp; 2011 – 2012</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Supervised 7–12 deputies, managed critical incidents, prepared evaluations, reviewed reports, and conducted internal investigations.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Administrative Sergeant</div>
+          <div class="job-date">2009 – 2011</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Managed scheduling for ~70 patrol deputies. Oversaw the Telestaff automated scheduling project, served as county-wide parking violation hearing officer, and reviewed/drafted department policies.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Detective, Support Services</div>
+          <div class="job-date">2002 – 2005</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Conducted pre-employment background investigations, administered testing, handled internal misconduct investigations, and managed employee personnel records.</p>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-title">Deputy Sheriff, Patrol</div>
+          <div class="job-date">1997 – 2002</div>
+        </div>
+        <div class="job-org">El Dorado County Sheriff's Office</div>
+        <p>Responded to calls for service, investigated crimes, enforced laws, prepared reports for prosecution, testified in court, and conducted proactive crime suppression activities.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="awards-assoc">
+        <div>
+          <div class="section-label">Awards</div>
+          <div class="award-item">2022 Team of the Year – Office of Emergency Services</div>
+          <div class="award-item">2021 Sworn Supervisor of the Year</div>
+          <div class="award-item">2014 Team of the Year – Explosive Ordnance Disposal</div>
+        </div>
+        <div>
+          <div class="section-label">Professional Associations</div>
+          <div class="assoc-item">California Emergency Services Association</div>
+          <div class="assoc-item">International Association of Emergency Managers</div>
+          <div class="assoc-item">Association of Threat Assessment Professionals</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>Moke Auwae &nbsp;·&nbsp; 916.871.3814 &nbsp;·&nbsp; moke.auwae@yahoo.com</footer>
+</div>
+</body>
+</html>
